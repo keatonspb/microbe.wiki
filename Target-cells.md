@@ -1,0 +1,1 @@
+Target cells are the main source of evolution points. To capture a cell, the virus must approach it and start capturing it with the help of a special weapon. If the capture is successful, then evolution points are awarded to the virus.
